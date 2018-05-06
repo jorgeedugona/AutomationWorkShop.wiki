@@ -1,58 +1,60 @@
-# 1. connecting to the Cluster
+## 1. Connecting to the ONTAP Cluster
 `Connect-NcController 10.67.12.59`
 
-# 2. show cluster information
+## 2. show cluster information
 `Get-NcCluster`
  
-# 3. show node information
+## 3. show node information
 `Get-NcNode`
  
-# 4. show the number of disks assigned to each controller
+## 4. show the number of disks assigned to each controller
 `Get-NcDisk | %{ $_.DiskOwnershipInfo.HomeNodeName } | Group-Object`
  
-# 5. show a summary of disk status
+## 5. show a summary of disk status
 `Get-NcDisk | %{ $_.DiskRaidInfo.ContainerType } | Group-Object`
  
-# 6. show failed disks
+## 6. show failed disks
 `Get-NcDisk | ?{ $_.DiskRaidInfo.ContainerType -eq "broken" }`
  
-# 7. show root aggregates
+## 7. show root aggregates
 `Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $true }`
 
-# 8. show Data aggregates
+## 8. show Data aggregates
 `Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
 
-# 9 create a new SVM
+## 9 create a new SVM
 # 9.1 Replace the "x" to create $svmName variable (e.g. Automation3)
 `$svmName = "AutomationX"`
 
 # 9.2 Create $rootAggrName variable to keep the data aggregates
 `$rootAggrName = Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
 
-# 9.3 Creating a hastable to create SVM
-`$SVMAutomation = @{`
-    `# a name for the SVM`
-    `"Name" = $svmName;`
+# 9.3 Creating a hastable to create SVM 
+`
+$SVMAutomation = @{
+    # a name for the SVM
+    "Name" = $svmName;
 
-    `# the name of the root volume, easy to keep track of`
-    `# by using the SVM name in the name of the root vol`
-    `"RootVolume" = "$($svmName)_root";`
+    # the name of the root volume, easy to keep track of
+    # by using the SVM name in the name of the root vol
+    "RootVolume" = "$($svmName)_root";
 
-    `# the aggregate to create the root volume on`
-    `"RootVolumeAggregate" = $rootAggrName[0];`
+    # the aggregate to create the root volume on
+    "RootVolumeAggregate" = $rootAggrName[0];
 
-    `# the NSS setting, use "file" if unsure`
-    `"NameServerSwitch" = "file";`
+    # the NSS setting, use "file" if unsure
+    "NameServerSwitch" = "file";
 
-    `# will vary based on how you're accessing the volumes`
-    `# unix = NFS, iSCSI, and/or FC/FCoE`
-    `# ntfs = CIFS/SMB`
-    `# mixed = all of the above`
-    `"RootVolumeSecurityStyle" = "unix";`
+    # will vary based on how you're accessing the volumes
+    # unix = NFS, iSCSI, and/or FC/FCoE
+    # ntfs = CIFS/SMB
+    # mixed = all of the above
+    "RootVolumeSecurityStyle" = "unix";
 
-    `# language, C.UTF-8 is a good default if unsure`
-    `"Language" = "C.UTF-8";`
-`}`
+    # language, C.UTF-8 is a good default if unsure
+    "Language" = "C.UTF-8";
+}
+`
 
 # 9.4 Creating SVM
 `New-NcVserver @SVMAutomation`
