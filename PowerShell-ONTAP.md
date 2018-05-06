@@ -55,7 +55,6 @@ $SVMAutomation = @{
     "Language" = "C.UTF-8";
 }
 ```
-
 ## 9.4 Creating SVM
 `New-NcVserver @SVMAutomation`
 
@@ -100,10 +99,8 @@ $LIF_Interface = @{
 
     #Specifies the administrative status of the LIF.
     "AdministrativeStatus" = "up";
-
 }
 ```
-
 ## 12.5 Creating NetInterface
 `New-NcNetInterface @LIF_Interface`
 
