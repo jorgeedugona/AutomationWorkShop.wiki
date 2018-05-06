@@ -23,26 +23,26 @@
 `Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
 
 ## 9 create a new SVM
-# 9.1 Replace the "x" to create $svmName variable (e.g. Automation3)
+## 9.1 Replace the "x" to create the $svmName variable (e.g. Automation3)
 `$svmName = "AutomationX"`
 
-# 9.2 Create $rootAggrName variable to keep the data aggregates
+## 9.2 Create $rootAggrName variable to keep the data aggregates
 `$rootAggrName = Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
 
-# 9.3 Creating a hastable to create SVM 
-`
+## 9.3 Creating a hastable to create SVM 
+```
 $SVMAutomation = @{
-    # a name for the SVM
+    # Name for the SVM
     "Name" = $svmName;
 
-    # the name of the root volume, easy to keep track of
+    # The name of the root volume, easy to keep track of
     # by using the SVM name in the name of the root vol
     "RootVolume" = "$($svmName)_root";
 
-    # the aggregate to create the root volume on
+    # The aggregate to create the root volume on
     "RootVolumeAggregate" = $rootAggrName[0];
 
-    # the NSS setting, use "file" if unsure
+    # The NSS setting, use "file" if unsure
     "NameServerSwitch" = "file";
 
     # will vary based on how you're accessing the volumes
@@ -54,60 +54,58 @@ $SVMAutomation = @{
     # language, C.UTF-8 is a good default if unsure
     "Language" = "C.UTF-8";
 }
-`
+```
 
-# 9.4 Creating SVM
+## 9.4 Creating SVM
 `New-NcVserver @SVMAutomation`
 
-# 12. Create network interf
-ace
-# 12.1 Create a variable with the IP address
-`$Address = "10.67.12.x
-##Testing
-$Address = "10.67.12.230"
-"`
+## 12. Create network interface
+## 12.1 Create a variable with the IP address
+`$Address = "10.67.12.x`
 
-# 12.2 Create a variable with the NetMask
+## 12.2 Create a variable with the NetMask
 `$NetMask = "255.255.255.0"`
 
-# 12.3 Create a variable with the node information
+## 12.3 Create a variable with the node information
 `$Node = Get-NcNode`
 
-# 12.4 Create a hastable to create LIF 
+## 12.4 Create a hastable to create LIF 
 
-`$LIF_Interface = @{`
+```
+$LIF_Interface = @{
 
-    `#Name of the LIF`
-    `"Name" = $svmName+'_lif_node1';`
+    #Name of the LIF
+    "Name" = $svmName+'_lif_node1';
 
-    `#Name of the SVM`
-    `"Vserver" = $svmName;`
+    #Name of the SVM
+    "Vserver" = $svmName;
 
-    `#Role of the LIF ()`
-    `"Role" = "Data";`
+    #Role of the LIF ()
+    "Role" = "Data";
          
-    `#Node 1`
-    `"Node" = $Node[0].Node`
+    #Node 1
+    "Node" = $Node[0].Node
 
-    `#Port in node 1`
-    `"Port" = "a0a-20";`
+    #Port in node 1
+    "Port" = "a0a-20";
 
-    `#Data Protocols (e.g. nfs, cifs, iscsi, fcp)`
-    `"DataProtocols" = "nfs";`
+    #Data Protocols (e.g. nfs, cifs, iscsi, fcp)
+    "DataProtocols" = "nfs";
 
-    `#IP Address`
-    `"Address" = $Address;`
+    #IP Address
+    "Address" = $Address;
 
-    `#Netmask`
-    `"Netmask" = $NetMask;`
+    #Netmask
+    "Netmask" = $NetMask;
 
-    `#Specifies the administrative status of the LIF.`
-    `"AdministrativeStatus" = "up";`
+    #Specifies the administrative status of the LIF.
+    "AdministrativeStatus" = "up";
 
-`}`
+}
+```
 
-#12.5 Creating NetInterface
+## 12.5 Creating NetInterface
 `New-NcNetInterface @LIF_Interface`
 
-#12.6 Create a default gateway
+## 12.6 Create a default gateway
 `New-NcNetRoute -Destination 0.0.0.0/0 -Gateway 10.67.12.1 -Metric 20 -VserverContext $svmName`
