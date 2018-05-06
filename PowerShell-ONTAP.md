@@ -1,5 +1,9 @@
 ## 1. Connecting to the ONTAP Cluster
 `Connect-NcController 10.67.12.59`
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Connect-NcController.png?raw=true" alt="Main Menu"/>
+</p>
 
 
 ## 2. show cluster information
@@ -61,7 +65,7 @@ $SVMAutomation = @{
 
 ## 12. Create network interface
 ## 12.1 Create a variable with the IP address
-`$Address = "10.67.12.x`
+`$Address = "10.67.12.x"`
 
 ## 12.2 Create a variable with the NetMask
 `$NetMask = "255.255.255.0"`
@@ -107,3 +111,6 @@ $LIF_Interface = @{
 
 ## 12.6 Create a default gateway
 `New-NcNetRoute -Destination 0.0.0.0/0 -Gateway 10.67.12.1 -Metric 20 -VserverContext $svmName`
+
+## 12.7 Test connectivity with the Ping command.
+`ping 10.67.12.x`
