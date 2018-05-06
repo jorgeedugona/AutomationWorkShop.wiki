@@ -8,31 +8,76 @@
 
 ## 2. show cluster information
 `Get-NcCluster`
- 
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcCluster.png?raw=true" alt="Main Menu"/>
+</p>
+
 ## 3. show node information
 `Get-NcNode`
  
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcNode.png?raw=true" alt="Main Menu"/>
+</p>
+
 ## 4. show the number of disks assigned to each controller
 `Get-NcDisk | %{ $_.DiskOwnershipInfo.HomeNodeName } | Group-Object`
  
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk0.png?raw=true" alt="Main Menu"/>
+</p>
+
 ## 5. show a summary of disk status
 `Get-NcDisk | %{ $_.DiskRaidInfo.ContainerType } | Group-Object`
  
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk1.png?raw=true" alt="Main Menu"/>
+</p>
+
 ## 6. show failed disks
 `Get-NcDisk | ?{ $_.DiskRaidInfo.ContainerType -eq "broken" }`
  
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk2.png?raw=true" alt="Main Menu"/>
+</p>
+
 ## 7. show root aggregates
 `Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $true }`
 
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcAggr0.png?raw=true" alt="Main Menu"/>
+</p>
+
 ## 8. show Data aggregates
 `Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcAggr1.png?raw=true" alt="Main Menu"/>
+</p>
 
 ## 9 create a new SVM
 ## 9.1 Replace the "x" to create the $svmName variable (e.g. Automation3)
 `$svmName = "AutomationX"`
 
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-$svmName.png?raw=true" alt="Main Menu"/>
+</p>
+
 ## 9.2 Create $rootAggrName variable to keep the data aggregates
 `$rootAggrName = Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-$rootAggrName.png?raw=true" alt="Main Menu"/>
+</p>
 
 ## 9.3 Creating a hastable to create SVM 
 ```
@@ -60,8 +105,18 @@ $SVMAutomation = @{
     "Language" = "C.UTF-8";
 }
 ```
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-$SVMAutomation.png?raw=true" alt="Main Menu"/>
+</p>
+
 ## 9.4 Creating SVM
 `New-NcVserver @SVMAutomation`
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcVserver.png?raw=true" alt="Main Menu"/>
+</p>
 
 ## 12. Create network interface
 ## 12.1 Create a variable with the IP address
