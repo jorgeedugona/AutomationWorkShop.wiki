@@ -189,7 +189,7 @@ $LIF_Interface = @{
 
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcInterface.PNG?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcNetInterface.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 12.6 Create a default gateway
