@@ -68,7 +68,7 @@
 
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-$svmName.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24svmName.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 9.2 Create $rootAggrName variable to keep the data aggregates
@@ -76,7 +76,7 @@
 
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-$rootAggrName.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24rootAggrName.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 9.3 Creating a hastable to create SVM 
@@ -105,9 +105,10 @@ $SVMAutomation = @{
     "Language" = "C.UTF-8";
 }
 ```
+
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-$SVMAutomation.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24SVMAutomation.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 9.4 Creating SVM
