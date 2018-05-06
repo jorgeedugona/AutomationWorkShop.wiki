@@ -2,7 +2,7 @@
 `Connect-NcController 10.67.12.59`
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Connect-NcController.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Connect-NcController.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 
@@ -11,7 +11,7 @@
 
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcCluster.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcCluster.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 3. show node information
@@ -19,7 +19,7 @@
  
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcNode.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcNode.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 4. show the number of disks assigned to each controller
@@ -27,7 +27,7 @@
  
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk0.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk0.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 5. show a summary of disk status
@@ -35,7 +35,7 @@
  
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk1.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk1.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 6. show failed disks
@@ -43,7 +43,7 @@
  
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk2.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk2.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 7. show root aggregates
@@ -51,7 +51,7 @@
 
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcAggr0.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcAggr0.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 8. show Data aggregates
@@ -59,7 +59,7 @@
 
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcAggr1.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcAggr1.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 9 create a new SVM
@@ -116,18 +116,34 @@ $SVMAutomation = @{
 
 <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcVserver.png?raw=true" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcVserver.PNG?raw=true" alt="Main Menu"/>
 </p>
 
 ## 12. Create network interface
 ## 12.1 Create a variable with the IP address
 `$Address = "10.67.12.x"`
 
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24Address.PNG?raw=true" alt="Main Menu"/>
+</p>
+
+
 ## 12.2 Create a variable with the NetMask
 `$NetMask = "255.255.255.0"`
 
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24Netmask.PNG?raw=true" alt="Main Menu"/>
+</p>
+
 ## 12.3 Create a variable with the node information
 `$Node = Get-NcNode`
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24Node.PNG?raw=true" alt="Main Menu"/>
+</p>
 
 ## 12.4 Create a hastable to create LIF 
 
@@ -162,11 +178,32 @@ $LIF_Interface = @{
     "AdministrativeStatus" = "up";
 }
 ```
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24LIF_Interface.PNG?raw=true" alt="Main Menu"/>
+</p>
+
 ## 12.5 Creating NetInterface
 `New-NcNetInterface @LIF_Interface`
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcInterface.PNG?raw=true" alt="Main Menu"/>
+</p>
 
 ## 12.6 Create a default gateway
 `New-NcNetRoute -Destination 0.0.0.0/0 -Gateway 10.67.12.1 -Metric 20 -VserverContext $svmName`
 
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcNetRoute.PNG?raw=true" alt="Main Menu"/>
+</p>
+
 ## 12.7 Test connectivity with the Ping command.
 `ping 10.67.12.x`
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Ping.PNG?raw=true" alt="Main Menu"/>
+</p>
