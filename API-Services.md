@@ -1,4 +1,4 @@
-AUTOMATION WORKSHOP NetApp API Services
+# AUTOMATION WORKSHOP NetApp API Services
 ### Step 1. Accessing the swagger interface of API Services.
 ## Enter the below URL in the browser.  
 **API Services URL:** `https://10.67.10.183:8443`
@@ -48,7 +48,7 @@ AUTOMATION WORKSHOP NetApp API Services
 **Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/clusters?name=str9-nacho`
 **Key of the "str9-nacho" cluster:** `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=cluster,uuid=aa5b3279-4ba0-11e7-a83b-00a0986217ed`
 
-## Step 2.2 - List all SVMs in the Nacho Cluster using the GET method. Enter the key for **"str9-nacho"** in the key field and press **"Try it out!"**.
+## Step 2.2 - List all SVMs in the str9-nacho Cluster using the GET method. Enter the **KEY** for **"str9-nacho"** in the key field and press **"Try it out!"**.
 ## Output:
 
 ```
@@ -72,23 +72,100 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
 Example:
 **Key of the "Workshop_Automation" cluster:** `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=vserver,uuid=41e37f43-4528-11e8-a103-00a0986217ed`
 
-## Step 5 - List all volumes in the "Workshop_Automation" SVM - 
+## Step 2.4 - List all volumes in the "AutomationX" SVM using the GET method. Enter the **KEY** for **"AutomationX"** in the key field and press **"Try it out!"**.
 
+
+Example with "Workshop_Automation" SVM:
+## Output:
+```
+{
+  "status": {
+    "code": "SUCCESS"
+  },
+  "result": {
+    "total_records": 5,
+    "records": [
+      {
+```
 **Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes?storage_vm_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvserver%2Cuuid%3D41e37f43-4528-11e8-a103-00a0986217ed`
 
-## Step 6 - List all aggregates on the Nacho Cluster 
+## Step 2.5 - List all aggregates on the **"str9-nacho"** Cluster using the GET method. Enter the **KEY** for **"str9-nacho"** in the key field and press **"Try it out!"**.
 
+
+
+## Output:
+```
+{
+  "status": {
+    "code": "SUCCESS"
+  },
+  "result": {
+    "total_records": 4,
+    "records": [
+      {
+```
 **Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/aggregates?cluster_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed`
 
-Question - How many aggregates are there on the Nacho Cluster? And how many have FlashPool enabled? Answer - 4 and 1.
+## Question: 
+How many aggregates are there on the str9-nacho Cluster? Answer - 4
+And how many have FlashPool enabled? (Tip Ctrl+F "is_composite") Answer - 1
 
+## Step 2.6 Get the aggregate key for the FabricPool Aggregate using the GET method. Enter **"str9-nacho"** in the name field and press **"Try it out!"**.(Tip "is_composite=true")
+
+## Output:
+```
+{
+  "status": {
+    "code": "SUCCESS"
+  },
+  "result": {
+    "total_records": 1,
+    "records": [
+      {
+        "snapshot_size_total": 0,
+        "snaplock_type": "non_snaplock",
+        "aggregate_type": "ssd",
+        "state": "online",
+        "raid_size": 24,
+        "node_key": "aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=cluster_node,uuid=bec9997a-4b87-11e7-9592-00a0985f0c2a",
+        "is_composite": true,
+        "size_avail_percent": 91,
+        "snapshot_size_used": 0,
+        "object_store_key": "aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=object_store,uuid=4fec2dd3-2d27-11e8-ab8c-00a0986217ed",
+        "volume_compression_space_savings": 163069190144,
+        "name": "str9_nacho_2_SSD_1",
+        "size_used_percent": 9,
+        "size_total": 3464999215104,
+        "is_snaplock": false,
+        "mirror_status": "unmirrored",
+        "key": "aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca",
+        "is_hybrid_enabled": false,
+        "size_avail": 3143792115712,
+        "cluster_key": "aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=cluster,uuid=aa5b3279-4ba0-11e7-a83b-00a0986217ed",
+        "uses_shared_disks": true,
+        "hybrid_cache_size_total": 0,
+        "raid_status": "raid_dp, normal",
+        "volume_dedupe_space_savings": 304258158592,
+        "total_committed": 158502546898944,
+        "block_type": "64_bit",
+        "size_used": 321207099392,
+        "raid_type": "raid_dp",
+        "is_hybrid": false,
+        "has_local_root": false,
+        "snapshot_size_avail": 0,
+        "has_partner_root": false,
+        "total_reserved_space": 0
+      }
+    ]
+  }
+}
+```
 **Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/aggregates?is_composite=true&cluster_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed`
 
-## Step 7 - Get the aggregate key for the FabricPool Aggregate 
-`aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca`
+**Key of the FabricPool Aggregate:** `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca`
 
 
-## Step 8 - Create a volume called "Pablo#1" in the "Workshop Automation SVM" on the FabricPool enabled aggregate, with the size of 20MB.
+## Step 3 - Create a volume called "Pablo#1" in the "Workshop Automation SVM" on the FabricPool enabled aggregate, with the size of 20MB.
 
 
 **Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes`
