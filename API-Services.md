@@ -45,8 +45,10 @@
   }
 }
 ```
-**Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/clusters?name=str9-nacho`
-**Key of the "str9-nacho" cluster:** `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=cluster,uuid=aa5b3279-4ba0-11e7-a83b-00a0986217ed`
+**Request URL:** 
+`https://10.67.10.183:8443/api/5.0/ontap/clusters?name=str9-nacho`
+**Key of the "str9-nacho" cluster:** 
+`aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=cluster,uuid=aa5b3279-4ba0-11e7-a83b-00a0986217ed`
 
 ## Step 2.2 - List all SVMs in the str9-nacho Cluster using the GET method. Enter the **KEY** for **"str9-nacho"** in the key field and press **"Try it out!"**.
 ## Output:
@@ -63,14 +65,16 @@
 ```
 Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this case the answer is 8.
 
-**Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/clusters/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed/storage-vms`
+**Request URL:** 
+`https://10.67.10.183:8443/api/5.0/ontap/clusters/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed/storage-vms`
 
 ## Step 2.3 - Get the SVM key for the **AutomationX** SVM (Tip: use Ctrl+F)
 
 
 
 Example:
-**Key of the "Workshop_Automation" cluster:** `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=vserver,uuid=41e37f43-4528-11e8-a103-00a0986217ed`
+**Key of the "Workshop_Automation" cluster:** 
+`aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=vserver,uuid=41e37f43-4528-11e8-a103-00a0986217ed`
 
 ## Step 2.4 - List all volumes in the "AutomationX" SVM using the GET method. Enter the **KEY** for **"AutomationX"** in the key field and press **"Try it out!"**.
 
@@ -87,7 +91,8 @@ Example with "Workshop_Automation" SVM:
     "records": [
       {
 ```
-**Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes?storage_vm_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvserver%2Cuuid%3D41e37f43-4528-11e8-a103-00a0986217ed`
+**Request URL:** 
+`https://10.67.10.183:8443/api/5.0/ontap/volumes?storage_vm_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvserver%2Cuuid%3D41e37f43-4528-11e8-a103-00a0986217ed`
 
 ## Step 2.5 - List all aggregates on the **"str9-nacho"** Cluster using the GET method. Enter the **KEY** for **"str9-nacho"** in the key field and press **"Try it out!"**.
 
@@ -104,7 +109,8 @@ Example with "Workshop_Automation" SVM:
     "records": [
       {
 ```
-**Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/aggregates?cluster_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed`
+**Request URL:** 
+`https://10.67.10.183:8443/api/5.0/ontap/aggregates?cluster_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed`
 
 ## Question: 
 How many aggregates are there on the str9-nacho Cluster? Answer - 4
@@ -160,22 +166,26 @@ And how many have FlashPool enabled? (Tip Ctrl+F "is_composite") Answer - 1
   }
 }
 ```
-**Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/aggregates?is_composite=true&cluster_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed`
+**Request URL:** 
+`https://10.67.10.183:8443/api/5.0/ontap/aggregates?is_composite=true&cluster_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed`
 
-**Key of the FabricPool Aggregate:** `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca`
+**Key of the FabricPool Aggregate:** 
+`aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca`
 
 
-## Step 3 - Create a volume called "Pablo#1" in the "Workshop Automation SVM" on the FabricPool enabled aggregate, with the size of 20MB.
+## Step 3 - Create a volume called "Automation123" in the "AutomationX" on the FabricPool enabled aggregate, with the size of 20MB using the POST method.
+
 
 
 **Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes`
 
+Example: 
 ```
 {
   "storage_vm_key": "aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=vserver,uuid=41e37f43-4528-11e8-a103-00a0986217ed",
   "aggregate_key": ["aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca"],
   "size": "20971520"
-  "name": "Pablo1"
+  "name": "Automation123"
 
 }
 ```
