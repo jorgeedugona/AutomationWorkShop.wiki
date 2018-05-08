@@ -183,8 +183,8 @@ Example:
 ```
 {
   "storage_vm_key": "aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=vserver,uuid=41e37f43-4528-11e8-a103-00a0986217ed",
-  "aggregate_key": ["aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca"],
-  "size": "20971520"
+  "aggregate_keys": ["aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca"],
+  "size": "20971520",
   "name": "Automation123"
 
 }
