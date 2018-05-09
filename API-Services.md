@@ -100,9 +100,12 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
 
 ## Step 2.4 - List all volumes in the "AutomationX" SVM using the GET method. Enter the **KEY** for **"AutomationX"** in the key field and press **"Try it out!"**.
 
-<Image>
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Get-5-ontap-storage-vms-key-volumes.PNG?raw=true" alt="Main Menu"/>
+</p>
 
-Example with "Workshop_Automation" SVM:
+## Example with "Workshop_Automation" SVM:
 ## Output:
 ```
 {
