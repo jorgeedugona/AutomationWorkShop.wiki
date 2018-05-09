@@ -3,13 +3,20 @@
 ## Enter the below URL in the browser.  
 **API Services URL:** `https://10.67.10.183:8443`
 
-<Image>
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Please%20Wait.PNG?raw=true" alt="Main Menu"/>
+</p>
+
 
 ## Step 2. Find The SVM "AutomationX" in the Cluster "str9-nacho"
 ## Step 2.1 - First get the Key for the cluster using the GET method. Enter **"str9-nacho"** in the name field and press **"Try it out!"**.
 
-<Image>
-  
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Get-5-ontap-clusters.PNG?raw=true" alt="Main Menu"/>
+</p>
+
 ## Output:
 
 ```
@@ -51,6 +58,12 @@
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=cluster,uuid=aa5b3279-4ba0-11e7-a83b-00a0986217ed`
 
 ## Step 2.2 - List all SVMs in the str9-nacho Cluster using the GET method. Enter the **KEY** for **"str9-nacho"** in the key field and press **"Try it out!"**.
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Get-5-ontap-storage-vms.PNG?raw=true" alt="Main Menu"/>
+</p>
+
 ## Output:
 
 ```
@@ -70,11 +83,20 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
 
 ## Step 2.3 - Get the SVM key for the **AutomationX** SVM (Tip: use Ctrl+F)
 
-<Image>
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Get-5-ontap-clusters-key-storage-vms0.PNG?raw=true" alt="Main Menu"/>
+</p>
 
-Example: 
-**Key of the "Workshop_Automation" cluster:** 
+## Example: 
+**Key of the "Workshop_Automation" SVM:** 
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=vserver,uuid=41e37f43-4528-11e8-a103-00a0986217ed`
+
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Get-5-ontap-clusters-key-storage-vms1.PNG?raw=true" alt="Main Menu"/>
+</p>
 
 ## Step 2.4 - List all volumes in the "AutomationX" SVM using the GET method. Enter the **KEY** for **"AutomationX"** in the key field and press **"Try it out!"**.
 
