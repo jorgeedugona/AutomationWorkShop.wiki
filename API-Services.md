@@ -3,12 +3,12 @@
 ## Enter the below URL in the browser.  
 **API Services URL:** `https://10.67.10.183:8443`
 
-
+<Image>
 
 ## Step 2. Find The SVM "AutomationX" in the Cluster "str9-nacho"
 ## Step 2.1 - First get the Key for the cluster using the GET method. Enter **"str9-nacho"** in the name field and press **"Try it out!"**.
 
-
+<Image>
   
 ## Output:
 
@@ -70,7 +70,7 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
 
 ## Step 2.3 - Get the SVM key for the **AutomationX** SVM (Tip: use Ctrl+F)
 
-
+<Image>
 
 Example:
 **Key of the "Workshop_Automation" cluster:** 
@@ -78,6 +78,7 @@ Example:
 
 ## Step 2.4 - List all volumes in the "AutomationX" SVM using the GET method. Enter the **KEY** for **"AutomationX"** in the key field and press **"Try it out!"**.
 
+<Image>
 
 Example with "Workshop_Automation" SVM:
 ## Output:
@@ -96,7 +97,7 @@ Example with "Workshop_Automation" SVM:
 
 ## Step 2.5 - List all aggregates on the **"str9-nacho"** Cluster using the GET method. Enter the **KEY** for **"str9-nacho"** in the key field and press **"Try it out!"**.
 
-
+<Image>
 
 ## Output:
 ```
@@ -173,9 +174,10 @@ And how many have FlashPool enabled? (Tip Ctrl+F "is_composite") Answer - 1
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca`
 
 
-## Step 3 - Create a volume called "Automation123" in the "AutomationX" on the FabricPool enabled aggregate, with the size of 20MB using the POST method.
+## Step 3 - Create a volume using API-S.
+## Step 3.1 - Create a volume called "Automation_API_VOL" in the "AutomationX" SVM on the FabricPool enabled aggregate, with the size of 20MB using the POST method. Use the below Example code as reference, remember you need to use the **"storage_vm_key"** of your "AutomationX" SVM. Press **"Try it out!"** to execute.
 
-
+<Image>
 
 **Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes`
 
@@ -185,24 +187,25 @@ Example:
   "storage_vm_key": "aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=vserver,uuid=41e37f43-4528-11e8-a103-00a0986217ed",
   "aggregate_keys": ["aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca"],
   "size": "20971520",
-  "name": "Automation123"
-
+  "name": "Automation_API_VOL"
 }
 ```
 
-## Step 9 - Check your volume is there - 
+## Step 3.2 - Check your volume has been created and get the volume key using the GET method.(Tip. use the storage_vm_key and name). Press **"Try it out!"** to execute.
+
+<Image>
+ 
 **Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes?storage_vm_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvserver%2Cuuid%3D41e37f43-4528-11e8-a103-00a0986217ed`
 
-## Step 10 - Get your volume key - 
+## Step 4 Delete the Volume using API-S
+## Step 4.1 Get your volume key from the previous step.
+Example:
+**Key of the Volume:**
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=volume,uuid=b4c398ee-9045-494a-ae5e-4740bf7c4a8b`
 
-## Step 11 - Delete your volume
+## Step 4.2 Before the volume is deleted, it has be offline. Use the volume key and below example code in the body field. The PUT method is needed for this. Press **"Try it out!"** to execute
 
-First Modify it to take it offline - 
-
-**Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes`
-
-`https://10.67.10.183:8443/api/5.0/ontap/volumes/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvolume%2Cuuid%3Db4c398ee-9045-494a-ae5e-4740bf7c4a8b`
+<image>
 
 ```
 {
@@ -210,8 +213,13 @@ First Modify it to take it offline -
 }
 ```
 
-Then delete volume
+**Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvolume%2Cuuid%3Db4c398ee-9045-494a-ae5e-4740bf7c4a8b`
 
+## Step 4.2 Delete volume
+
+<image>
+
+**Request URL:** 
 `https://10.67.10.183:8443/api/5.0/ontap/volumes/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvolume%2Cuuid%3Db4c398ee-9045-494a-ae5e-4740bf7c4a8b`
 ***
 
