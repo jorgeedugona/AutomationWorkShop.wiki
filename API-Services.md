@@ -72,7 +72,7 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
 
 <Image>
 
-Example:
+Example: 
 **Key of the "Workshop_Automation" cluster:** 
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=vserver,uuid=41e37f43-4528-11e8-a103-00a0986217ed`
 
@@ -199,11 +199,11 @@ Example:
 
 ## Step 4 Delete the Volume using API-S
 ## Step 4.1 Get your volume key from the previous step.
-Example:
+Example: 
 **Key of the Volume:**
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=volume,uuid=b4c398ee-9045-494a-ae5e-4740bf7c4a8b`
 
-## Step 4.2 Before the volume is deleted, it has be offline. Use the volume key and below example code in the body field. The PUT method is needed for this. Press **"Try it out!"** to execute
+## Step 4.2 Before the volume is deleted, it has be offline. Use the volume key and below example code in the body field. The PUT method is needed for this. Press **"Try it out!"** to execute.
 
 <image>
 
@@ -215,12 +215,10 @@ Example:
 
 **Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvolume%2Cuuid%3Db4c398ee-9045-494a-ae5e-4740bf7c4a8b`
 
-## Step 4.2 Delete volume
+## Step 4.2 Delete volume with the DELETE method. Use the volume key and press **"Try it out!"**.
 
 <image>
 
 **Request URL:** 
 `https://10.67.10.183:8443/api/5.0/ontap/volumes/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvolume%2Cuuid%3Db4c398ee-9045-494a-ae5e-4740bf7c4a8b`
-***
 
-***
