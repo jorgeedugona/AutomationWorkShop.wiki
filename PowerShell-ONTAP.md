@@ -79,7 +79,7 @@
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24rootAggrName.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 9.3 Creating a hastable to create SVM 
+## 9.3 Creating a hashtable to create SVM 
 ```
 $SVMAutomation = @{
     # Name for the SVM
@@ -145,7 +145,7 @@ $SVMAutomation = @{
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24Node.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 12.4 Create a hastable to create LIF 
+## 12.4 Create a hashtable to create LIF 
 
 ```
 $LIF_Interface = @{
