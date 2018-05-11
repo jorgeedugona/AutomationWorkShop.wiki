@@ -1,1 +1,73 @@
 Workflow Automation (WFA)
+
+## Step 1. Logging into WFA as Operator
+## Enter the below URL in the browser.  
+**WFA Services URL:** `https://str9-wfa4.stratus9.co.uk`/
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Logging.PNG" alt="Logging into WFA"/>
+</p>
+
+## Step 1.2 Enter the username and password for Operator1 
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Logging-Operator.PNG" alt="Logging WFA as Operator"/>
+</p>
+
+## Step 1.3 Take a look at the number of workflows that are available.
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Automation-Operator-View.PNG" alt="WFA Operator's View"/>
+</p>
+
+## Step 2. Create a Volume using "Create a Clustered Data ONTAP Volume" workflow.  
+
+## Step 2.1 Click on the **"Storage Provisioning"** category.
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Storage-Provisioning.PNG" alt="WFA Operator's View"/>
+</p>
+
+## Step 2.2 Click on the "Create a Clustered Data ONTAP Volume" workflow.
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume0.PNG" alt="WFA Operator's View"/>
+</p>
+
+## Step 2.3 Select "str9-nacho" from the **Cluster** drop-down,
+## Select "AutomationX" SVM from the **Storage Virtual Machine** drop-down,
+## Select "flexvol" from the **Extended Volume Style** drop-down and
+## Enter 1 in the "Volume Size (GB)" 
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume1.PNG" alt="WFA Operator's View"/>
+</p>
+
+## Step 2.1
+
+## Step 6
+
+## Step 7
+
+## Step 5
+
+## Step 6
+
+## Step 7
+
+## Step 5
+
+## Step 6
+
+## Step 7
+
+## Step 5
+
+## Step 6
+
+## Step 7
