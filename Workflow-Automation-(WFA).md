@@ -38,10 +38,8 @@ Workflow Automation (WFA)
 <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume0.PNG" alt="WFA Operator's View"/>
 </p>
 
-## Step 2.3 Select "str9-nacho" from the **Cluster** drop-down,
-## Select "AutomationX" SVM from the **Storage Virtual Machine** drop-down,
-## Select "flexvol" from the **Extended Volume Style** drop-down and
-## Enter 1 in the "Volume Size (GB)" 
+## Step 2.3 Select "str9-nacho" from the **"Cluster"** drop-down, "AutomationX" SVM from the **"Storage Virtual Machine"** drop-down, "flexvol" from the **Extended Volume Style** drop-down and enter 1 in the "Volume Size (GB)" field. 
+Click Execute. 
 
 <br />
 <p align="center">
