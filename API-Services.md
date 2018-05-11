@@ -53,7 +53,6 @@
 ```
 **Request URL:** 
 `https://10.67.10.183:8443/api/5.0/ontap/clusters?name=str9-nacho`
-
 **Key of the "str9-nacho" cluster:** 
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=cluster,uuid=aa5b3279-4ba0-11e7-a83b-00a0986217ed`
 
