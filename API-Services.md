@@ -203,13 +203,6 @@ And how many have FlashPool enabled? (Tip: Ctrl+F "is_composite") Answer - 1
 ## Step 3 - Create a volume using API-S.
 ## Step 3.1 - Create a volume called "Automation_API_VOL" in the "AutomationX" SVM on the FabricPool enabled aggregate, with the size of 20MB using the POST method. Use the below Example code as a reference, remember you need to use the **"storage_vm_key"** of your "AutomationX" SVM. Press **"Try it out!"** to execute.
 
-<br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Post-5-ontap-volumes.PNG?raw=true" alt="Main Menu"/>
-</p>
-
-**Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes`
-
 Example: 
 ```
 {
@@ -219,6 +212,17 @@ Example:
   "name": "Automation_API_VOL"
 }
 ```
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Post-5-ontap-volumes.PNG?raw=true" alt="Main Menu"/>
+</p>
+
+
+
+**Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes`
+
+
 
 ## Step 3.2 - Check your volume has been created and get the volume key using the GET method.(Tip. use the storage_vm_key and name). Press **"Try it out!"** to execute.
 
@@ -235,18 +239,18 @@ Example:
 **Key of the Volume:** \
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=volume,uuid=b4c398ee-9045-494a-ae5e-4740bf7c4a8b`
 
-## Step 4.2 Before the volume is deleted, it has be offline. Use the volume key and below example code in the body field. The PUT method is needed for this. Press **"Try it out!"** to execute.
-
-<br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Put-5-ontap-volumes.PNG?raw=true" alt="Main Menu"/>
-</p>
+## Step 4.2 Before the volume is deleted, it has be offline. The PUT method is needed for this along with the volume key and below example code. Press **"Try it out!"** to execute.
 
 ```
 {
   "state": "offline"
 }
 ```
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Put-5-ontap-volumes.PNG?raw=true" alt="Main Menu"/>
+</p>
 
 **Request URL:** \
 `https://10.67.10.183:8443/api/5.0/ontap/volumes/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvolume%2Cuuid%3Db4c398ee-9045-494a-ae5e-4740bf7c4a8b`
