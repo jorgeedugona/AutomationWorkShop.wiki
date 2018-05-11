@@ -77,7 +77,7 @@
 ```
 Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this case the answer is 8.
 
-**Request URL:** 
+**Request URL:** \
 `https://10.67.10.183:8443/api/5.0/ontap/clusters/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed/storage-vms`
 
 ## Step 2.3 - Get the SVM key for the **AutomationX** SVM (Tip: use Ctrl+F)
