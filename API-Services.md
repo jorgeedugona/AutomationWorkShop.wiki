@@ -88,7 +88,7 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
 </p>
 
 ## Example: 
-**Key of the "Workshop_Automation" SVM:** 
+**Key of the "Workshop_Automation" SVM:** \
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=vserver,uuid=41e37f43-4528-11e8-a103-00a0986217ed`
 
 
@@ -116,7 +116,7 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
     "records": [
       {
 ```
-**Request URL:** 
+**Request URL:** \
 `https://10.67.10.183:8443/api/5.0/ontap/volumes?storage_vm_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvserver%2Cuuid%3D41e37f43-4528-11e8-a103-00a0986217ed`
 
 ## Step 2.5 - List all aggregates on the **"str9-nacho"** Cluster using the GET method. Enter the **KEY** for **"str9-nacho"** in the key field and press **"Try it out!"**.
@@ -137,7 +137,7 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
     "records": [
       {
 ```
-**Request URL:** 
+**Request URL:** \
 `https://10.67.10.183:8443/api/5.0/ontap/aggregates?cluster_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed`
 
 ## Question: 
@@ -194,10 +194,10 @@ And how many have FlashPool enabled? (Tip: Ctrl+F "is_composite") Answer - 1
   }
 }
 ```
-**Request URL:** 
+**Request URL:** \
 `https://10.67.10.183:8443/api/5.0/ontap/aggregates?is_composite=true&cluster_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed`
 
-**Key of the FabricPool Aggregate:** 
+**Key of the FabricPool Aggregate:** \
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca`
 
 ## Step 3 - Create a volume using API-S.
@@ -232,7 +232,7 @@ Example:
 ## Step 4 Delete the Volume using API-S
 ## Step 4.1 Get your volume key from the previous step.
 Example: 
-**Key of the Volume:**
+**Key of the Volume:** \
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=volume,uuid=b4c398ee-9045-494a-ae5e-4740bf7c4a8b`
 
 ## Step 4.2 Before the volume is deleted, it has be offline. Use the volume key and below example code in the body field. The PUT method is needed for this. Press **"Try it out!"** to execute.
@@ -248,7 +248,8 @@ Example:
 }
 ```
 
-**Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvolume%2Cuuid%3Db4c398ee-9045-494a-ae5e-4740bf7c4a8b`
+**Request URL:** \
+`https://10.67.10.183:8443/api/5.0/ontap/volumes/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvolume%2Cuuid%3Db4c398ee-9045-494a-ae5e-4740bf7c4a8b`
 
 ## Step 4.2 Delete volume with the DELETE method. Use the volume key and press **"Try it out!"**.
 
@@ -257,6 +258,6 @@ Example:
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Delete-5-ontap-volumes.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-**Request URL:** 
+**Request URL:** \
 `https://10.67.10.183:8443/api/5.0/ontap/volumes/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvolume%2Cuuid%3Db4c398ee-9045-494a-ae5e-4740bf7c4a8b`
 
