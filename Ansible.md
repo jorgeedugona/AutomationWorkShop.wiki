@@ -84,18 +84,21 @@ Run the `ls` command to see the new directory created.
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/Ansible/Ansible-ls-new-directory.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-### Step 9. Run the `df` command to see that the NFS volume has been mounted successfully.
+### Step 9. 
+Run the `df` command to see that the NFS volume has been mounted successfully.
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/Ansible/Ansible-df.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-### Step 10. Access the `NFS_DIR_*` folder with `cd NFS_DIR_AutomationX` command. Use the `ls -la` command to see the hidden snapshots folder (e.g NFS_DIR_AutomationX is the name of the folder in this example). 
+### Step 10. 
+Access the `NFS_DIR_*` folder with `cd NFS_DIR_AutomationX` command. Use the `ls -la` command to see the hidden snapshots folder (e.g NFS_DIR_AutomationX is the name of the folder in this example). 
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/Ansible/Ansible-ls-la-NFS-Directory.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-### Step 11. If you want to create another NFS Mount repeat from step 8 with different volume name.  
+### Step 11. 
+If you want to create another NFS Mount repeat from step 8 with different volume name.  
