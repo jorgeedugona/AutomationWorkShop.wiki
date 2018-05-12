@@ -6,7 +6,7 @@ This task deploys the workshop environment:
 3. Updates and installs packages.  
 4. Pushes configuration files and modules.  
 
-### Step 1. `cd /home/Automation/TestDeployment`
+### Step 1. `cd /home/Automation/Deployment`
 
 ### Step 2. Copy the SSH key of target server with the command `ssh-copy-id root@10.67.12.233`, you will be prompted to enter the root password of the target server.
 
