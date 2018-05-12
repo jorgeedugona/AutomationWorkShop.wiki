@@ -19,7 +19,7 @@ Access the playbook folder with `cd ./AutomationWorkShop/Ansible-Code` command.
 Copy the SSH key of target server with the command `ssh-copy-id root@10.67.12.233`, you will be prompted to enter the root password of the target server.
 
 ### Step 3. 
-Run the playbook called main.yml with the command `sudo ansible-playbook main.yml -i inventory -k`
+Run the playbook called main.yml with the command `sudo ansible-playbook main.yml -i inventory.yml -k`
 
 <br />
 <p align="center">
