@@ -2,7 +2,7 @@ Workflow Automation (WFA)
 
 ## Step 1. Logging into WFA as Operator
 ## Enter the below URL in the browser.  
-**WFA Services URL:** `https://str9-wfa4.stratus9.co.uk`/
+**WFA Services URL:** `https://str9-wfa4.stratus9.co.uk`
 
 <br />
 <p align="center">
@@ -38,19 +38,82 @@ Workflow Automation (WFA)
 <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume0.PNG" alt="WFA Operator's View"/>
 </p>
 
-## Step 2.3 Select "str9-nacho" from the **"Cluster"** drop-down, "AutomationX" SVM from the **"Storage Virtual Machine"** drop-down, "flexvol" from the **Extended Volume Style** drop-down and enter 1 in the "Volume Size (GB)" field. 
-Click Execute. 
+## Step 2.3 Select "str9-nacho" from the **"Cluster"** drop-down, "AutomationX" SVM from the **"Storage Virtual Machine"** drop-down, "flexvol" from the **Extended Volume Style** drop-down and enter 1 in the "Volume Size (GB)" field. Click Execute to run the workflow. 
 
 <br />
 <p align="center">
 <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume1.PNG" alt="WFA Operator's View"/>
 </p>
 
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume2.PNG" alt="WFA Operator's View"/>
+</p>
+
+## Step 2.4 Check the volume was created using the PowerShell console:
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume2.PNG" alt="WFA Operator's View"/>
+</p>
+
+
 ## Step 2.1
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume2.PNG" alt="WFA Operator's View"/>
+</p>
+
+
+## Step 2.1
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume2.PNG" alt="WFA Operator's View"/>
+</p>
+
+
+## Step 2.1
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume2.PNG" alt="WFA Operator's View"/>
+</p>
+
+
+## Step 2.1
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume2.PNG" alt="WFA Operator's View"/>
+</p>
+
+
+## Step 2.1
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume2.PNG" alt="WFA Operator's View"/>
+</p>
+
 
 ## Step 6
 
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume2.PNG" alt="WFA Operator's View"/>
+</p>
+
+
 ## Step 7
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Create-Cluster-Data-Ontap-Volume2.PNG" alt="WFA Operator's View"/>
+</p>
+
 
 ## Step 5
 
