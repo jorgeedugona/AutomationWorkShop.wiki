@@ -69,7 +69,7 @@ Modidy the variable.yml file with `sudo nano variable.yml` command. Enter the `V
 To save the new changes, press (Ctrl+x) and Enter. 
 
 ### Step 7. 
-Run the playbook called NFS_Mount with the command `sudo ansible-playbook NFS_Mount`
+Run the playbook called NFS_Mount with the command `sudo ansible-playbook NFS_Mount.yml`
 
 <br />
 <p align="center">
