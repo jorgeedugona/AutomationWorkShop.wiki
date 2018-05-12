@@ -74,7 +74,7 @@ This task deploys the workshop environment:
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/Ansible/Ansible-df.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## Step 10. Access the `NFS_DIR_*` folder with `cd NFS_DIR_AutomationX` command to access the folder and use the `ls` command to see the snapshots folder (e.g NFS_DIR_AutomationX is the name of the folder in this example). 
+## Step 10. Access the `NFS_DIR_*` folder with `cd NFS_DIR_AutomationX` command. Use the `ls -la` command to see the hidden snapshots folder (e.g NFS_DIR_AutomationX is the name of the folder in this example). 
 
 <br />
 <p align="center">
