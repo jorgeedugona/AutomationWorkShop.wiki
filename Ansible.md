@@ -7,13 +7,13 @@ This task deploys the workshop environment:
 4. Pushes configuration files and modules.  
 
 ### Step 1. 
-SSH into the Ansible controller server and `cd /home/Automation/Deployment`
+SSH into the Ansible controller server.
 
 ### Step 2. 
-Clone the repository with the command `git clone https://github.com/jorgeedugona/AutomationWorkShop.git` 
+Clone the repository in the home directory with the command `git clone https://github.com/jorgeedugona/AutomationWorkShop.git` 
 
 ### Step 3. 
-Access the playbook folder with `cd Deployment/AutomationWorkShop/Ansible-Code/` command.
+Access the playbook folder with `cd ./AutomationWorkShop/Ansible-Code` command.
 
 ### Step 2. 
 Copy the SSH key of target server with the command `ssh-copy-id root@10.67.12.233`, you will be prompted to enter the root password of the target server.
