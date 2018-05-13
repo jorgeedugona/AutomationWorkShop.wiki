@@ -10,7 +10,7 @@ Logging into WFA as Operator, Enter the below URL in the browser.
 </p>
 
 ## Step 1.2 
-Enter the username and password for OperatorX (e.g Operator1) 
+Enter the username and password for OperatorX (e.g Operator1). 
 
 <br />
 <p align="center">
@@ -69,7 +69,7 @@ Check the volume was created using the PowerShell console:
 ## Step 3
 Clone an existing Workflow.
 ## Step 3.1
-Logout from WFA and Log back in as an Architect (e.g. Architect1)
+Logout from WFA and Log back in as an Architect (e.g. Architect1).
 
 <br />
 <p align="center">
@@ -94,7 +94,7 @@ Go to the **Designer** tab and select the **Workflows** section. Search for the 
 </p>
 
 ## Step 3.4
-A new cloned workflow will be created with the suffix **"-Copy(1)"**
+A new cloned workflow will be created with the suffix **"-Copy(1)"**.
 
 <br />
 <p align="center">
@@ -127,7 +127,7 @@ Click on the **Type** drop-down and select the **enum** option.
 </p>
 
 ## Step 4.3
-Enter the following values `1,2,3,4,5,6,7,8,9,10` in the **Enum Values:** field and tick the **Lock Values:** box as it is showed in the below. 
+Enter the following values `1,2,3,4,5,6,7,8,9,10` in the **Enum Values:** field and tick the **Lock Values:** box as it is showed in the below image. 
 
 <br />
 <p align="center">
@@ -135,15 +135,35 @@ Enter the following values `1,2,3,4,5,6,7,8,9,10` in the **Enum Values:** field 
 </p>
 
 ## Step 4.4
-Save the changes by clicking **"OK"** and **"SAVE"**
+Save the changes by clicking **"OK"** and **"SAVE"**.
 
 ## Step 4.5
-To rename the Workflow and make it ready for production go to the **Details** sub-tab. Change the name as it is showed in the below picture by adding the name of the Architect at the end to avoid duplicates (e.g. `Create Volume WorkShop Architect1`). Also tick the **"Ready for Production:"** box. 
+To rename the Workflow and make it ready for production go to the **Details** sub-tab. Change the name as it is showed in the below image by adding the name of the Architect at the end to avoid duplicates (e.g. `Create Volume WorkShop Architect1`). Also tick the **"Ready for Production:"** box. 
 
 <br />
 <p align="center">
 <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Rename-Ready-Production.PNG" alt="WFA Operator's View"/>
 </p>
+
+## Step 4.6
+Save the changes by clicking **"SAVE"**.
+
+## Step 4.7
+To see the modifications before the workflow is executed, click on **Preview**. 
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Preview0.PNG" alt="WFA Operator's View"/>
+</p>
+
+In the **"Volume Size(GB)"** field there should be a drop-down with a limited list of sizes as it is showed below.  
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Preview.PNG" alt="WFA Operator's View"/>
+</p>
+
+## Step 5
 
 
 ## Step After logging back as Operator, check the "No Category" category. You should find your cloned workflow with the modifications. 
@@ -161,7 +181,7 @@ To rename the Workflow and make it ready for production go to the **Details** su
 
 <br />
 <p align="center">
-<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Rename-Ready-Production.PNG" alt="WFA Operator's View"/>
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Preview0.PNG" alt="WFA Operator's View"/>
 </p>
 
 
