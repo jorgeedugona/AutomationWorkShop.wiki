@@ -59,7 +59,7 @@ Select "str9-nacho" from the **"Cluster"** drop-down, "AutomationX" SVM from the
 </p>
 
 ## Step 2.4 
-Check the volume was created using the PowerShell console:
+Check the volume was created using the PowerShell console with `Get-Ncvol -Vserver AutomationX` (e.g Automation4)
 
 <br />
 <p align="center">
@@ -156,17 +156,27 @@ To see the modifications before the workflow is executed, click on **Preview**.
 <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Preview0.PNG" alt="WFA Operator's View"/>
 </p>
 
-In the **"Volume Size(GB)"** field there should be a drop-down with a limited list of sizes as it is showed below.  
+In the **"Volume Size(GB)"** field there should be a drop-down with a list of sizes as it is showed below.  
 
 <br />
 <p align="center">
 <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Preview.PNG" alt="WFA Operator's View"/>
 </p>
 
-## Step 5
 
+## Step 4.8
+Click on Cancel and logout from WFA.
 
-## Step After logging back as Operator, check the "No Category" category. You should find your cloned workflow with the modifications. 
+## Step 5 Execute the Cloned Workflow.
+Log back into WFA as Operator (e.g Operator1).  
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Logging-Operator.PNG" alt="Logging WFA as Operator"/>
+</p>
+
+## Step 5.1 
+After logging back as Operator, check the **"No Category"** category. The cloned workflow should be there under the name of **"Create Volume WorkShop Architect1"** . 
 
 <br />
 <p align="center">
@@ -174,39 +184,18 @@ In the **"Volume Size(GB)"** field there should be a drop-down with a limited li
 </p>
 
 
-
-
-
-## Step 6
+## Step 5.2
+Select "str9-nacho" from the **"Cluster"** drop-down, "AutomationX" SVM from the **"Storage Virtual Machine"** drop-down, "flexvol" from the **Extended Volume Style** drop-down and any size from the NEW "Volume Size (GB)" drop-down. Click Execute to run the workflow.
 
 <br />
 <p align="center">
-<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Preview0.PNG" alt="WFA Operator's View"/>
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Execute.PNG" alt="WFA Operator's View"/>
 </p>
 
-
-## Step 7
+## Step 5.3
+Finally check the volume was created using the PowerShell console with `Get-Ncvol -Vserver AutomationX` (e.g Automation4)
 
 <br />
 <p align="center">
-<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Variable-View.PNG" alt="WFA Operator's View"/>
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-POSH-Get-NcVol-Clone.PNG" alt="WFA Operator's View"/>
 </p>
-
-
-## Step 5
-
-## Step 6
-
-## Step 7
-
-## Step 5
-
-## Step 6
-
-## Step 7
-
-## Step 5
-
-## Step 6
-
-## Step 7
