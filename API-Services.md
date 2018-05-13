@@ -1,6 +1,6 @@
 # AUTOMATION WORKSHOP NetApp API Services
 ### Step 1. Accessing the swagger interface of API Services.
-## Enter the below URL in the browser.  
+Enter the below URL in the browser.  
 **API Services URL:** `https://10.67.10.183:8443`
 
 <br />
@@ -9,7 +9,8 @@
 </p>
 
 ## Step 2. Find The SVM "AutomationX" in the Cluster "str9-nacho"
-## Step 2.1 - First get the Key for the cluster using the GET method. Enter **"str9-nacho"** in the name field and press **"Try it out!"**.
+## Step 2.1 
+First get the Key for the cluster using the GET method. Enter **"str9-nacho"** in the name field and press **"Try it out!"**.
 
 <br />
 <p align="center">
@@ -56,7 +57,8 @@
 **Key of the "str9-nacho" cluster:** \
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=cluster,uuid=aa5b3279-4ba0-11e7-a83b-00a0986217ed` 
 
-## Step 2.2 - List all SVMs in the str9-nacho Cluster using the GET method. Enter the **KEY** for **"str9-nacho"** in the key field and press **"Try it out!"**.
+## Step 2.2 
+List all SVMs in the str9-nacho Cluster using the GET method. Enter the **KEY** for **"str9-nacho"** in the key field and press **"Try it out!"**.
 
 <br />
 <p align="center">
@@ -80,7 +82,8 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
 **Request URL:** \
 `https://10.67.10.183:8443/api/5.0/ontap/clusters/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dcluster%2Cuuid%3Daa5b3279-4ba0-11e7-a83b-00a0986217ed/storage-vms`
 
-## Step 2.3 - Get the SVM key for the **AutomationX** SVM (Tip: use Ctrl+F)
+## Step 2.3 
+Get the SVM key for the **AutomationX** SVM (Tip: use Ctrl+F)
 
 <br />
 <p align="center">
@@ -97,7 +100,8 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Get-5-ontap-clusters-key-storage-vms1.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## Step 2.4 - List all volumes in the "AutomationX" SVM using the GET method. Enter the **KEY** for **"AutomationX"** in the key field and press **"Try it out!"**.
+## Step 2.4 
+List all volumes in the "AutomationX" SVM using the GET method. Enter the **KEY** for **"AutomationX"** in the key field and press **"Try it out!"**.
 
 <br />
 <p align="center">
@@ -119,7 +123,8 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
 **Request URL:** \
 `https://10.67.10.183:8443/api/5.0/ontap/volumes?storage_vm_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvserver%2Cuuid%3D41e37f43-4528-11e8-a103-00a0986217ed`
 
-## Step 2.5 - List all aggregates on the **"str9-nacho"** Cluster using the GET method. Enter the **KEY** for **"str9-nacho"** in the key field and press **"Try it out!"**.
+## Step 2.5 
+List all aggregates on the **"str9-nacho"** Cluster using the GET method. Enter the **KEY** for **"str9-nacho"** in the key field and press **"Try it out!"**.
 
 <br />
 <p align="center">
@@ -144,7 +149,8 @@ Question - How many SVM's are there on the **"str9-nacho"** Cluster?  In this ca
 How many aggregates are there on the str9-nacho Cluster? Answer - 4
 And how many have FlashPool enabled? (Tip: Ctrl+F "is_composite") Answer - 1
 
-## Step 2.6 Get the aggregate key for the FabricPool Aggregate using the GET method. Enter **"str9-nacho"** in the name field and press **"Try it out!"**.(Tip "is_composite=true")
+## Step 2.6  
+Get the aggregate key for the FabricPool Aggregate using the GET method. Enter **"str9-nacho"** in the name field and press **"Try it out!"**.(Tip "is_composite=true")
 
 ## Output:
 ```
@@ -201,7 +207,8 @@ And how many have FlashPool enabled? (Tip: Ctrl+F "is_composite") Answer - 1
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=aggregate,uuid=90e8d1c6-cf85-43b5-a1bc-0f000a0d21ca`
 
 ## Step 3 - Create a volume using API-S.
-## Step 3.1 - Create a volume called "Automation_API_VOL" in the "AutomationX" SVM on the FabricPool enabled aggregate, with the size of 20MB using the POST method. Use the below Example code as a reference, remember you need to use the **"storage_vm_key"** of your "AutomationX" SVM. Press **"Try it out!"** to execute.
+## Step 3.1 
+Create a volume called "Automation_API_VOL" in the "AutomationX" SVM on the FabricPool enabled aggregate, with the size of 20MB using the POST method. Use the below Example code as a reference, remember you need to use the **"storage_vm_key"** of your "AutomationX" SVM. Press **"Try it out!"** to execute.
 
 Example: 
 ```
@@ -218,13 +225,12 @@ Example:
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/API-S/API-S-Post-5-ontap-volumes.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-
-
 **Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes`
 
 
 
-## Step 3.2 - Check your volume has been created and get the volume key using the GET method.(Tip. use the storage_vm_key and name). Press **"Try it out!"** to execute.
+## Step 3.2 
+Check your volume has been created and get the volume key using the GET method.(Tip. use the storage_vm_key and name). Press **"Try it out!"** to execute.
 
 <br />
 <p align="center">
@@ -234,12 +240,14 @@ Example:
 **Request URL:** `https://10.67.10.183:8443/api/5.0/ontap/volumes?storage_vm_key=aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvserver%2Cuuid%3D41e37f43-4528-11e8-a103-00a0986217ed`
 
 ## Step 4 Delete the Volume using API-S
-## Step 4.1 Get your volume key from the previous step.
+## Step 4.1 
+Get your volume key from the previous step.
 Example: 
 **Key of the Volume:** \
 `aa5b3279-4ba0-11e7-a83b-00a0986217ed:type=volume,uuid=b4c398ee-9045-494a-ae5e-4740bf7c4a8b`
 
-## Step 4.2 Before the volume is deleted, it has be offline. The PUT method is needed for this along with the volume key and below example code. Press **"Try it out!"** to execute.
+## Step 4.2 
+Before the volume is deleted, it has be offline. The PUT method is needed for this along with the volume key and below example code. Press **"Try it out!"** to execute.
 
 ```
 {
@@ -255,7 +263,8 @@ Example:
 **Request URL:** \
 `https://10.67.10.183:8443/api/5.0/ontap/volumes/aa5b3279-4ba0-11e7-a83b-00a0986217ed%3Atype%3Dvolume%2Cuuid%3Db4c398ee-9045-494a-ae5e-4740bf7c4a8b`
 
-## Step 4.2 Delete volume with the DELETE method. Use the volume key and press **"Try it out!"**.
+## Step 4.2  
+Delete volume with the DELETE method. Use the volume key and press **"Try it out!"**.
 
 <br />
 <p align="center">
