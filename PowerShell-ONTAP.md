@@ -1,85 +1,86 @@
-## 1. Connecting to the ONTAP Cluster
-`Connect-NcController 10.67.12.59`
+## Step 1. 
+Connecting to the ONTAP Cluster `Connect-NcController 10.67.12.59`
+
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Connect-NcController.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-
-## 2. show cluster information
-`Get-NcCluster`
+## Step 2. 
+How cluster information `Get-NcCluster`
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcCluster.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 3. show node information
-`Get-NcNode`
+## Step 3. 
+Show node information `Get-NcNode`
  
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcNode.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 4. show the number of disks assigned to each controller
-`Get-NcDisk | %{ $_.DiskOwnershipInfo.HomeNodeName } | Group-Object`
+## Step 4. 
+Show the number of disks assigned to each controller `Get-NcDisk | %{ $_.DiskOwnershipInfo.HomeNodeName } | Group-Object`
  
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk0.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 5. show a summary of disk status
-`Get-NcDisk | %{ $_.DiskRaidInfo.ContainerType } | Group-Object`
+## Step 5. 
+Show a summary of disk status `Get-NcDisk | %{ $_.DiskRaidInfo.ContainerType } | Group-Object`
  
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk1.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 6. show failed disks
-`Get-NcDisk | ?{ $_.DiskRaidInfo.ContainerType -eq "broken" }`
+## Step 6. 
+Show failed disks `Get-NcDisk | ?{ $_.DiskRaidInfo.ContainerType -eq "broken" }`
  
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcDisk2.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 7. show root aggregates
-`Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $true }`
+## Step 7. 
+Show root aggregates `Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $true }`
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcAggr0.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 8. show Data aggregates
-`Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
+## Step 8. 
+Show Data aggregates `Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Get-NcAggr1.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 9 create a new SVM
-## 9.1 Replace the "x" to create the $svmName variable (e.g. Automation3)
-`$svmName = "AutomationX"`
+## Step 9. create a new SVM
+## Step 9.1 
+Replace the "x" to create the $svmName variable (e.g. Automation3) `$svmName = "AutomationX"`
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24svmName.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 9.2 Create $rootAggrName variable to keep the data aggregates
-`$rootAggrName = Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
+## Step 9.2 
+Create $rootAggrName variable to keep the data aggregates `$rootAggrName = Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24rootAggrName.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 9.3 Creating a hashtable to create SVM 
+## Step 9.3 
+Creating a hashtable to create SVM 
 ```
 $SVMAutomation = @{
     # Name for the SVM
@@ -111,17 +112,17 @@ $SVMAutomation = @{
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24SVMAutomation.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 9.4 Creating SVM
-`New-NcVserver @SVMAutomation`
+## 9.4 
+Creating SVM `New-NcVserver @SVMAutomation`
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcVserver.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 12. Create network interface
-## 12.1 Create a variable with the IP address
-`$Address = "10.67.12.x"`
+## Step 12. Create network interface
+## Step 12.1 
+Create a variable with the IP address `$Address = "10.67.12.x"`
 
 <br />
 <p align="center">
@@ -129,23 +130,23 @@ $SVMAutomation = @{
 </p>
 
 
-## 12.2 Create a variable with the NetMask
-`$NetMask = "255.255.255.0"`
+## Step 12.2 
+Create a variable with the NetMask `$NetMask = "255.255.255.0"`
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24Netmask.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 12.3 Create a variable with the node information
-`$Node = Get-NcNode`
+## Step 12.3 
+Create a variable with the node information `$Node = Get-NcNode`
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24Node.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 12.4 Create a hashtable to create LIF 
+## Step 12.4 Create a hashtable to create LIF 
 
 ```
 $LIF_Interface = @{
@@ -184,24 +185,24 @@ $LIF_Interface = @{
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-%24LIF_Interface.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 12.5 Creating NetInterface
-`New-NcNetInterface @LIF_Interface`
+## Step 12.5 
+Creating NetInterface `New-NcNetInterface @LIF_Interface`
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcNetInterface.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 12.6 Create a default gateway
-`New-NcNetRoute -Destination 0.0.0.0/0 -Gateway 10.67.12.1 -Metric 20 -VserverContext $svmName`
+## Step 12.6 
+Create a default gateway `New-NcNetRoute -Destination 0.0.0.0/0 -Gateway 10.67.12.1 -Metric 20 -VserverContext $svmName`
 
 <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcNetRoute.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## 12.7 Test connectivity with the Ping command.
-`ping 10.67.12.x`
+## Step 12.7 
+Test connectivity with the Ping command `ping 10.67.12.x`
 
 <br />
 <p align="center">
