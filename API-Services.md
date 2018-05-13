@@ -1,4 +1,4 @@
-# AUTOMATION WORKSHOP NetApp API Services
+## AUTOMATION WORKSHOP NetApp API Services
 ### Step 1. Accessing the swagger interface of API Services.
 Enter the below URL in the browser.  
 **API Services URL:** `https://10.67.10.183:8443`
