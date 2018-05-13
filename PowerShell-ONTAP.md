@@ -201,6 +201,14 @@ Create a default gateway `New-NcNetRoute -Destination 0.0.0.0/0 -Gateway 10.67.1
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcNetRoute.PNG?raw=true" alt="Main Menu"/>
 </p>
 
+## Step 12.7
+Enabling NFS protocol in AutomationX SVM `Add-NcNfsService -VserverContext $svm_Name`
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Add-NcNFSService.PNG?raw=true" alt="Main Menu"/>
+</p>
+
 ## Step 12.7 
 Test connectivity with the Ping command `ping 10.67.12.x`
 
