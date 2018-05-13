@@ -135,7 +135,7 @@ Enter the following values `1,2,3,4,5,6,7,8,9,10` in the **Enum Values:** field 
 </p>
 
 ## Step 4.4
-Save the changes by clicking **"OK"** and **"SAVE"**.
+Save the changes by clicking on **"OK"** and **"SAVE"**.
 
 ## Step 4.5
 To rename the Workflow and make it ready for production go to the **Details** sub-tab. Change the name as it is showed in the below image by adding the name of the Architect at the end to avoid duplicates (e.g. `Create Volume WorkShop Architect1`). Also tick the **"Ready for Production:"** box. 
@@ -146,7 +146,7 @@ To rename the Workflow and make it ready for production go to the **Details** su
 </p>
 
 ## Step 4.6
-Save the changes by clicking **"SAVE"**.
+Save the changes by clicking on **"SAVE"**.
 
 ## Step 4.7
 To see the modifications before the workflow is executed, click on **Preview**. 
@@ -165,7 +165,7 @@ In the **"Volume Size(GB)"** field there should be a drop-down with a list of si
 
 
 ## Step 4.8
-Click on Cancel and logout from WFA.
+Click on **Cancel** and logout from WFA.
 
 ## Step 5 Execute the Cloned Workflow.
 Log back into WFA as Operator (e.g Operator1).  
@@ -182,7 +182,6 @@ After logging back as Operator, check the **"No Category"** category. The cloned
 <p align="center">
 <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Architect1.PNG" alt="WFA Operator's View"/>
 </p>
-
 
 ## Step 5.2
 Select "str9-nacho" from the **"Cluster"** drop-down, "AutomationX" SVM from the **"Storage Virtual Machine"** drop-down, "flexvol" from the **Extended Volume Style** drop-down and any size from the NEW "Volume Size (GB)" drop-down. Click Execute to run the workflow.
