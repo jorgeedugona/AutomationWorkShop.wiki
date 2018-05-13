@@ -105,7 +105,7 @@ A new cloned workflow will be created with the suffix **"-Copy(1)"**
 ## Step 4
 Improve the cloned workflow. 
 ## Step 4.1
-Click on the **User Inputs** sub tab and double click on the **VolumeSizeInGB** variable. 
+Click on the **User Inputs** sub-tab and double click on the **VolumeSizeInGB** variable. 
 
 <br />
 <p align="center">
@@ -113,16 +113,36 @@ Click on the **User Inputs** sub tab and double click on the **VolumeSizeInGB** 
 </p>
 
 ## Step 4.2
-The below window will appear, Click on the **Type** drop-down and select the enum option. 
+The below window will appear.  
 
 <br />
 <p align="center">
 <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Variable-View.PNG" alt="WFA Operator's View"/>
 </p>
 
+Click on the **Type** drop-down and select the **enum** option.
 <br />
 <p align="center">
 <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Enum.PNG" alt="WFA Operator's View"/>
+</p>
+
+## Step 4.3
+Enter the following values `1,2,3,4,5,6,7,8,9,10` in the **Enum Values:** field and tick the **Lock Values:** box as it is showed in the below. 
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-LockValues.PNG" alt="WFA Operator's View"/>
+</p>
+
+## Step 4.4
+Save the changes by clicking **"OK"** and **"SAVE"**
+
+## Step 4.5
+To rename the Workflow and make it ready for production go to the **Details** sub-tab. Change the name as it is showed in the below picture by adding the name of the Architect at the end to avoid duplicates (e.g. `Create Volume WorkShop Architect1`). Also tick the **"Ready for Production:"** box. 
+
+<br />
+<p align="center">
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Rename-Ready-Production.PNG" alt="WFA Operator's View"/>
 </p>
 
 
@@ -141,7 +161,7 @@ The below window will appear, Click on the **Type** drop-down and select the enu
 
 <br />
 <p align="center">
-<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Inputs-View.PNG" alt="WFA Operator's View"/>
+<img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/WFA/WFA-Clone-Create-Cluster-Data-Ontap-Volume-Workflow-Rename-Ready-Production.PNG" alt="WFA Operator's View"/>
 </p>
 
 
