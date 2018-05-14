@@ -222,7 +222,7 @@ Enabling NFS protocol in AutomationX SVM
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Add-NcNFSService.PNG?raw=true" alt="Main Menu"/>
 </p>
 
-## Step 12.7 
+## Step 12.8 
 Test connectivity with the Ping command `ping 10.67.12.x`
 
 <br />
