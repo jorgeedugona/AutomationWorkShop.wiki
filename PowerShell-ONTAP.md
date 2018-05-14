@@ -215,7 +215,7 @@ Create a default gateway
 
 ## Step 12.7
 Enabling NFS protocol in AutomationX SVM  
-`Add-NcNfsService -VserverContext $svm_Name`
+`Add-NcNfsService -VserverContext $svmName`
 
 <br />
 <p align="center">
