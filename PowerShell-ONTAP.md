@@ -24,7 +24,8 @@ Show node information `Get-NcNode`
 </p>
 
 ## Step 4. 
-Show the number of disks assigned to each controller `Get-NcDisk | %{ $_.DiskOwnershipInfo.HomeNodeName } | Group-Object`
+Show the number of disks assigned to each controller  
+`Get-NcDisk | %{ $_.DiskOwnershipInfo.HomeNodeName } | Group-Object`
  
 <br />
 <p align="center">
@@ -32,7 +33,8 @@ Show the number of disks assigned to each controller `Get-NcDisk | %{ $_.DiskOwn
 </p>
 
 ## Step 5. 
-Show a summary of disk status `Get-NcDisk | %{ $_.DiskRaidInfo.ContainerType } | Group-Object`
+Show a summary of disk status  
+`Get-NcDisk | %{ $_.DiskRaidInfo.ContainerType } | Group-Object`
  
 <br />
 <p align="center">
@@ -40,7 +42,8 @@ Show a summary of disk status `Get-NcDisk | %{ $_.DiskRaidInfo.ContainerType } |
 </p>
 
 ## Step 6. 
-Show failed disks `Get-NcDisk | ?{ $_.DiskRaidInfo.ContainerType -eq "broken" }`
+Show failed disks  
+`Get-NcDisk | ?{ $_.DiskRaidInfo.ContainerType -eq "broken" }`
  
 <br />
 <p align="center">
@@ -48,7 +51,8 @@ Show failed disks `Get-NcDisk | ?{ $_.DiskRaidInfo.ContainerType -eq "broken" }`
 </p>
 
 ## Step 7. 
-Show root aggregates `Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $true }`
+Show root aggregates  
+`Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $true }`
 
 <br />
 <p align="center">
@@ -56,7 +60,8 @@ Show root aggregates `Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $tr
 </p>
 
 ## Step 8. 
-Show Data aggregates `Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
+Show Data aggregates  
+`Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
 
 <br />
 <p align="center">
@@ -73,7 +78,8 @@ Replace the "x" to create the $svmName variable (e.g. Automation3) `$svmName = "
 </p>
 
 ## Step 9.2 
-Create $rootAggrName variable to keep the data aggregates `$rootAggrName = Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
+Create $rootAggrName variable to keep the data aggregates  
+`$rootAggrName = Get-NcAggr | ?{ $_.AggrRaidAttributes.HasLocalRoot -eq $false }`
 
 <br />
 <p align="center">
@@ -114,7 +120,8 @@ $SVMAutomation = @{
 </p>
 
 ## 9.4 
-Creating SVM `New-NcVserver @SVMAutomation`
+Creating SVM 
+`New-NcVserver @SVMAutomation`
 
 <br />
 <p align="center">
@@ -123,7 +130,8 @@ Creating SVM `New-NcVserver @SVMAutomation`
 
 ## Step 12. Create network interface
 ## Step 12.1 
-Create a variable with the IP address `$Address = "10.67.12.x"`
+Create a variable with the IP address 
+`$Address = "10.67.12.x"`
 
 <br />
 <p align="center">
@@ -132,7 +140,8 @@ Create a variable with the IP address `$Address = "10.67.12.x"`
 
 
 ## Step 12.2 
-Create a variable with the NetMask `$NetMask = "255.255.255.0"`
+Create a variable with the NetMask 
+`$NetMask = "255.255.255.0"`
 
 <br />
 <p align="center">
@@ -187,7 +196,8 @@ $LIF_Interface = @{
 </p>
 
 ## Step 12.5 
-Creating NetInterface `New-NcNetInterface @LIF_Interface`
+Creating NetInterface 
+`New-NcNetInterface @LIF_Interface`
 
 <br />
 <p align="center">
@@ -195,7 +205,8 @@ Creating NetInterface `New-NcNetInterface @LIF_Interface`
 </p>
 
 ## Step 12.6 
-Create a default gateway `New-NcNetRoute -Destination 0.0.0.0/0 -Gateway 10.67.12.1 -Metric 20 -VserverContext $svmName`
+Create a default gateway  
+`New-NcNetRoute -Destination 0.0.0.0/0 -Gateway 10.67.12.1 -Metric 20 -VserverContext $svmName`
 
 <br />
 <p align="center">
@@ -203,7 +214,8 @@ Create a default gateway `New-NcNetRoute -Destination 0.0.0.0/0 -Gateway 10.67.1
 </p>
 
 ## Step 12.7
-Enabling NFS protocol in AutomationX SVM `Add-NcNfsService -VserverContext $svm_Name`
+Enabling NFS protocol in AutomationX SVM  
+`Add-NcNfsService -VserverContext $svm_Name`
 
 <br />
 <p align="center">
