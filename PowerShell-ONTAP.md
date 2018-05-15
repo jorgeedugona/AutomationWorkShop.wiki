@@ -229,3 +229,44 @@ Test connectivity with the Ping command `ping 10.67.12.x`
 <p align="center">
   <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Ping.PNG?raw=true" alt="Main Menu"/>
 </p>
+
+## Step 13
+Create an Export policy.
+`New-NcExportPolicy -Name $svmName"_AnsibleExport" -VserverContext $svmName`
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcExportPolicy.PNG?raw=true" alt="Main Menu"/>
+</p>
+
+## Step 13.1
+Create Rule. (e.g 0.0.0.0/0)
+```
+New-NcExportRule -Policy $svmName"_AnsibleExport" -ClientMatch "0.0.0.0/0" `
+                -ReadOnlySecurityFlavor any -ReadWriteSecurityFlavor any `
+                -VserverContext $svmName -Protocol nfs -SuperUserSecurityFlavor any
+```
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-New-NcExportRule.PNG?raw=true" alt="Main Menu"/>
+</p>
+
+## Step 13.2 Assign export policy to the Root Volume
+
+```
+$attr = Get-NcVol -Template
+Initialize-NcObjectProperty -Object $attr -Name VolumeExportAttributes
+$attr.VolumeExportAttributes.Policy = $svmName+"_AnsibleExport"
+$query = Get-NcVol -Template
+$query.Name = $svmName+"_root"
+$query.Vserver = $svmName
+Update-NcVol -Query $query -Attributes $attr -FlexGroupVolume:$false
+```
+
+<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AutomationWorkShop/blob/master/Images/POSH/POSH-Update-NcVol.PNG?raw=true" alt="Main Menu"/>
+</p>
+
+
